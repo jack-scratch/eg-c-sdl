@@ -1,0 +1,52 @@
+`[a-z][a-z0-9]+` - Identifier
+
+* Literals
+`[0-9]` - Integral
+	`\.` - Floating-point
+		`[0-9]` - Precision
+
+			`i` - Integer
+			`ui` - Integer (unsigned)
+
+			`l` - "Long" integer
+			`ll` - "Long" long integer
+
+** Arrays
+List of values, comma-separated.
+
+`\[[0-9](?,)+\]`
+
+* Types
+** Integral
+`unsigned`? - No "sign" bit
+	`char` - 8
+	`int` - 16
+	`long int` - 32
+	`long long int` - 64
+
+** Floating-point
+`float`
+`double` - Double precision
+
+* Variable
+`<type> [a-z][a-z0-9]+` - Define
+	`= <value>` - Initialize
+
+* Functions
+Add trailing brackets on identifier.
+
+`[a-z][a-z0-9]+()` - Declare
+
+```
+[a-z][a-z0-9]+() {
+}
+``` - Define
+
+** Arguments
+List of declarations, comma-separated.
+
+`[a-z][a-z0-9]+([a-z][a-z0-9],+)`
+
+* Pointers
+`&[a-z][a-z0-9]+` - Reference
+~*[a-z][a-z0-9]+~ - De-reference
